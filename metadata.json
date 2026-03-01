@@ -1,0 +1,5 @@
+{
+  "name": "MoodVibe - AI Mood Scanner & Recommendations",
+  "description": "An AI-powered mood scanner that detects your vibe and recommends curated comfort items to match your emotional state.",
+  "requestFramePermissions": ["camera"]
+}
